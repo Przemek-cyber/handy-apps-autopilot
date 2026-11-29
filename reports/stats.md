@@ -1,9 +1,13 @@
-# Statystyki Handy Apps · 2026-11-22
+# Statystyki Handy Apps · 2026-11-29
 
 | Data | Apka | Styl otwarcia | Temat | Zasięg | Wyśw. | Polub. | Kom. | Zapis. | Udost. |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-22 | BikepackPilot | question | [Rest days on a multi-day bikepacking trip: when to schedule them and how to use them (laundry, resupply, bike check, sleep). Calm, practical on-screen text; light product mention only.](https://www.tiktok.com/@handy_apps82/video/7710871866973359392) | 0 | 249 | 0 | 0 | 0 | 0 |
-| 2026-11-22 | Ready72h | pov | [Who would check on you in a winter blackout? A 5-minute neighbour plan](https://www.instagram.com/reel/DgCHPu_kd-Q/) | 8 | 8 | 0 | 0 | 0 | 0 |
+| 2026-11-29 | BikepackPilot | myth | [Chain and drivetrain care on a multi-day trip: a 2-minute daily routine (wipe the chain, lube lightly, check for grit, quick look at bolts and tyres) and how to adapt it after wet or dusty days. Calm, practical on-screen text; general maintenance only; light product mention only.](https://www.tiktok.com/@handy_apps82/video/7713469548912971047) | 0 | 238 | 0 | 0 | 0 | 0 |
+| 2026-11-29 | Ready72h | pov | [Fridge and freezer in a power cut: what to eat first](https://www.instagram.com/reel/DgUI3dANNcu/) | 15 | 17 | 0 | 0 | 0 | 0 |
+| 2026-11-25 | BikepackPilot | pov | [Bike fit check before a long trip: 5 quick adjustments to prevent numb hands, sore knees and saddle pain on multi-day rides (saddle height and tilt, bar reach, cleat or pedal position, padding and contact points, and why you should do a loaded test ride a week before). Calm, practical on-screen text; general comfort guidance only, no medical advice; light product mention only.](https://www.tiktok.com/@handy_apps82/video/7711985328231386401) | 235 | 235 | 0 | 0 | 0 | 0 |
+| 2026-11-25 | Ready72h | number | [Safe light in a blackout: torches and headlamps instead of candles](https://www.instagram.com/reel/DgJ1tJrvW8Q/) | 8 | 10 | 0 | 0 | 0 | 0 |
+| 2026-11-22 | BikepackPilot | question | [Rest days on a multi-day bikepacking trip: when to schedule them and how to use them (laundry, resupply, bike check, sleep). Calm, practical on-screen text; light product mention only.](https://www.tiktok.com/@handy_apps82/video/7710871866973359392) | 238 | 253 | 0 | 0 | 0 | 0 |
+| 2026-11-22 | Ready72h | pov | [Who would check on you in a winter blackout? A 5-minute neighbour plan](https://www.instagram.com/reel/DgCHPu_kd-Q/) | 10 | 10 | 0 | 0 | 0 | 0 |
 | 2026-11-18 | BikepackPilot | pov | [Why 100 km on a map is not 100 km on the bike: how surface, heat, wind and rain change your riding day (and how to plan for it by splitting a route into 50 km segments)](https://www.tiktok.com/@handy_apps82/video/7709387626310012192) | 199 | 206 | 0 | 0 | 0 | 0 |
 | 2026-11-18 | Ready72h | myth | [Food without a stove or microwave during a power cut](https://www.instagram.com/reel/Df30IEcjQhS/) | 5 | 5 | 0 | 0 | 0 | 0 |
 | 2026-11-15 | BikepackPilot | number | [Navigation without signal: offline maps and backups](https://www.tiktok.com/@handy_apps82/video/7708274188833934625) | 249 | 255 | 0 | 0 | 0 | 0 |
@@ -52,22 +56,22 @@
 
 | apka | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
-| BikepackPilot | 22 | 95 | 0.3 |
-| Ready72h | 23 | 16 | 0.1 |
+| BikepackPilot | 24 | 107 | 0.2 |
+| Ready72h | 25 | 15 | 0.1 |
 
 ## Średni zasięg wg: styl otwarcia
 
 | styl otwarcia | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
 | (przed testem) | 14 | 6 | 0.3 |
-| myth | 6 | 84 | 0.5 |
-| number | 6 | 118 | 0.2 |
-| pov | 12 | 85 | 0.0 |
-| question | 7 | 20 | 0.0 |
+| myth | 7 | 72 | 0.4 |
+| number | 7 | 102 | 0.1 |
+| pov | 14 | 91 | 0.0 |
+| question | 7 | 54 | 0.0 |
 
 ## Średni zasięg wg: forma
 
 | forma | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
-| pokaz slajdów | 25 | 45 | 0.2 |
-| rolka | 20 | 66 | 0.1 |
+| pokaz slajdów | 28 | 58 | 0.2 |
+| rolka | 21 | 63 | 0.1 |
