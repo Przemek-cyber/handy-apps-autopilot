@@ -1,0 +1,74 @@
+{
+  "app": "ready72h",
+  "platform": "instagram",
+  "format": "reel",
+  "style": "reel",
+  "hook_style": "question",
+  "topic": "Documents ready in one waterproof folder",
+  "pillar": "value",
+  "publish_on": "2026-12-02",
+  "created_at": "2026-11-30T18:25:33+00:00",
+  "content": {
+    "format": "reel",
+    "hook": "Where are your documents right now?",
+    "scenes": [
+      {
+        "text": "Where are your *documents* right now?",
+        "seconds": 2,
+        "visual": "card"
+      },
+      {
+        "text": "One waterproof folder. *ID copies*, insurance, medical info.",
+        "seconds": 3,
+        "visual": "clip",
+        "clip": "go-bag-15-minutes.mp4"
+      },
+      {
+        "text": "Add key *phone numbers* on paper. Phones can fail.",
+        "seconds": 3,
+        "visual": "clip",
+        "clip": "family-communication-plan.mp4"
+      },
+      {
+        "text": "One folder, ready to grab. *Calm* and sorted.",
+        "seconds": 2.5,
+        "visual": "card"
+      }
+    ],
+    "caption": "Emergency documents checklist: where are yours right now?\n\nPut them in one waterproof folder or zip bag. Keep it somewhere you can grab it fast.\n\nWhat goes in:\n• Copies of ID and passports\n• Insurance details\n• A list of medicines and health info\n• Bank and card contact numbers\n• Key phone numbers written on paper\n• A little cash\n\nKeep originals safe and use copies in the folder. Check it once a year.\n\nIt takes a short while now. It saves a lot of stress later.\n\nWhere do you keep your documents right now?\n\nFree calculators and guides: ready72h.com\nComment \"PLAN\" and I'll send you the link in DM — or tap the link in bio.",
+    "question": "Where do you keep your documents right now?",
+    "hashtags": [
+      "#emergencypreparedness",
+      "#72hourkit",
+      "#gobag",
+      "#preparedness",
+      "#poweroutage"
+    ],
+    "alt_text": "Text-on-screen reel about keeping ID copies, insurance and medical info in one waterproof folder, with app screens of the go-bag and family communication plan.",
+    "sources_used": [
+      "MSB",
+      "BBK",
+      "RCB"
+    ]
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.5,
+    "music": "17-sigmamusicart-514564.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Scene 4 'Grab-and-go in one minute' is an unsupported, slightly misleading time claim (the app's checklist is '15 minutes to leave the house'). Reworded.",
+        "Hashtags #householdpreparedness, #emergencydocuments and #blackoutprep are invented or rarely used compounds. Replaced with established tags.",
+        "Everything else passes: structure, clip matching, timing, caption length, question on its own line, CTA order, and calm, safe, general advice."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}
