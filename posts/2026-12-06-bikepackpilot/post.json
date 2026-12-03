@@ -1,0 +1,70 @@
+{
+  "app": "bikepackpilot",
+  "platform": "tiktok",
+  "format": "reel",
+  "style": "slideshow",
+  "hook_style": "number",
+  "topic": "Riding in the rain on a self-supported trip: 5 calm habits for wet days (keep one dry layer that never gets packed wet, use a stuff sack or dry bag liner for sleeping gear and electronics, lower tyre pressure slightly only if your tyres and surface suit it and brake earlier because stopping takes longer, stop for a warm snack and change into dry clothes at the first break rather than waiting, and plan a shorter day or an indoor stop when it keeps pouring). General comfort guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set rain for each 50 km segment, and gear recommendations adapt to the conditions you enter.",
+  "pillar": "value",
+  "publish_on": "2026-12-06",
+  "created_at": "2026-12-03T18:26:11+00:00",
+  "content": {
+    "format": "carousel",
+    "hook": "5 habits that make rain rideable",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "*5 habits* that make rain rideable",
+        "body": "Calm tips for wet days on a self-supported trip."
+      },
+      {
+        "kind": "point",
+        "title": "Keep *one layer* dry",
+        "body": "One dry layer never gets packed wet. Sleeping gear and electronics go in a dry bag liner."
+      },
+      {
+        "kind": "point",
+        "title": "Brake earlier. *Dry off* early.",
+        "body": "Stopping takes longer. Have a warm snack, change into dry clothes. Heavy rain? Shorten the day."
+      },
+      {
+        "kind": "cta",
+        "title": "Set *rain* for every segment",
+        "body": "Gear tips adapt to your conditions."
+      }
+    ],
+    "caption": "Bikepacking in the rain: 5 calm habits for wet days.\n\n1. Keep one dry layer that never gets packed wet.\n2. Use a stuff sack or dry bag liner for sleeping gear and electronics.\n3. Brake earlier. Stopping takes longer in the wet.\n4. At the first break, have a warm snack and change into dry clothes. Don't wait.\n5. If it keeps pouring, plan a shorter day or an indoor stop.\n\nIn BikepackPilot you can set rain for each 50 km segment, and gear recommendations adapt to the conditions you enter.\n\nWhat's your best wet-weather trick?\n\nFree route plans with maps (Tour Divide, EuroVelo, Green Velo…): bikepackpilot.com/routes\nPlan your next trip at bikepackpilot.com (link in bio).",
+    "question": "What's your best wet-weather trick?",
+    "hashtags": [
+      "#bikepacking",
+      "#bikepackingtips",
+      "#bicycletouring",
+      "#cyclingtips",
+      "#gravelbike"
+    ],
+    "alt_text": "Carousel with five calm habits for riding in the rain on a self-supported bikepacking trip: dry layer, dry bags, braking earlier, warm snack, shorter days.",
+    "sources_used": []
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.6,
+    "music": "14-nastelbom-time-617068.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Slide 3 clip (set rain/heat/wind screen) does not match the slide text about braking and dry clothes; removed.",
+        "Slide 3 title 'Warm up early' is ambiguous and the warm snack from the caption was missing; clarified.",
+        "Caption item 3 gave tyre-pressure advice. It was hedged but unnecessary, so it was simplified to keep guidance general and safe.",
+        "Hashtags #cyclingintherain and #gravelbikepacking are not strong TikTok tags; replaced with more popular niche tags.",
+        "The product line in the CTA slide and caption stays within approved facts."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}

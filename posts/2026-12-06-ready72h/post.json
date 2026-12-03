@@ -1,0 +1,82 @@
+{
+  "app": "ready72h",
+  "platform": "instagram",
+  "format": "reel",
+  "style": "slideshow",
+  "hook_style": "pov",
+  "topic": "The first hour of a blackout: a calm 5-step routine",
+  "pillar": "value",
+  "publish_on": "2026-12-06",
+  "created_at": "2026-12-03T18:25:16+00:00",
+  "content": {
+    "format": "carousel",
+    "hook": "POV: the lights go out. Now what?",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Blackout: *5 steps* for hour one",
+        "body": "A calm routine. Save it for later."
+      },
+      {
+        "kind": "point",
+        "title": "Steps *1–3*: check, light, unplug",
+        "body": "Check fuses and neighbours. Use a torch, not candles. Unplug sensitive devices."
+      },
+      {
+        "kind": "point",
+        "title": "Steps *4–5*: save and connect",
+        "body": "Keep the fridge shut. Phone on low power. Check on family and neighbours.",
+        "clip": "family-communication-plan.mp4"
+      },
+      {
+        "kind": "cta",
+        "title": "Be ready for the first *72 hours*",
+        "body": ""
+      }
+    ],
+    "caption": "Power outage checklist: a calm blackout routine for the first hour.\n\n1. Check if it's just you: fuses first, then ask a neighbour.\n2. Light: a torch or headlamp. Skip the candles.\n3. Unplug sensitive devices, so a power surge can't harm them.\n4. Keep the fridge and freezer closed. Save your phone battery.\n5. Check on family and neighbours, especially older people.\n\nThen take a breath. Many outages are short, and a simple routine keeps you calm.\n\nWhat's your first move when the lights go out?\n\nFree calculators and guides: ready72h.com\nComment \"PLAN\" and I'll send you the link in DM — or tap the link in bio.",
+    "question": "What's your first move when the lights go out?",
+    "hashtags": [
+      "#powercut",
+      "#poweroutage",
+      "#blackout",
+      "#emergencypreparedness",
+      "#preparedness"
+    ],
+    "alt_text": "Carousel with a calm 5-step routine for the first hour of a power blackout: check, light, unplug, save battery, check on others.",
+    "sources_used": [
+      "MSB",
+      "BBK",
+      "RCB"
+    ]
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.0,
+    "music": "07-nastelbom-463071.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Cover title is 10 words (max 8).",
+        "Missing required 'question' field (caption question exists but not returned separately).",
+        "#powercutplan is a doubtful, invented-style hashtag and #72hours is vague; replaced with more commonly used niche tags.",
+        "'Most outages are short' is a slightly broad claim; softened to 'Many'."
+      ]
+    },
+    {
+      "verdict": "fix",
+      "issues": [
+        "Caption first line should lead with the searchable keyword (blackout preparedness / power outage), not the POV phrasing.",
+        "Hashtags: #blackoutpreparedness and #householdpreparedness are invented/low-use compounds; #powerOutage had inconsistent casing. Replaced with established tags.",
+        "Everything else (advice safe and general, no product claims beyond approved facts, structure, CTA, question) is fine."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}
