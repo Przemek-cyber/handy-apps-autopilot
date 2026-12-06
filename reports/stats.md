@@ -1,14 +1,18 @@
-# Statystyki Handy Apps · 2026-11-29
+# Statystyki Handy Apps · 2026-12-06
 
 | Data | Apka | Styl otwarcia | Temat | Zasięg | Wyśw. | Polub. | Kom. | Zapis. | Udost. |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | BikepackPilot | myth | [Chain and drivetrain care on a multi-day trip: a 2-minute daily routine (wipe the chain, lube lightly, check for grit, quick look at bolts and tyres) and how to adapt it after wet or dusty days. Calm, practical on-screen text; general maintenance only; light product mention only.](https://www.tiktok.com/@handy_apps82/video/7713469548912971047) | 0 | 238 | 0 | 0 | 0 | 0 |
-| 2026-11-29 | Ready72h | pov | [Fridge and freezer in a power cut: what to eat first](https://www.instagram.com/reel/DgUI3dANNcu/) | 15 | 17 | 0 | 0 | 0 | 0 |
+| 2026-12-06 | BikepackPilot | number | [Riding in the rain on a self-supported trip: 5 calm habits for wet days (keep one dry layer that never gets packed wet, use a stuff sack or dry bag liner for sleeping gear and electronics, lower tyre pressure slightly only if your tyres and surface suit it and brake earlier because stopping takes longer, stop for a warm snack and change into dry clothes at the first break rather than waiting, and plan a shorter day or an indoor stop when it keeps pouring). General comfort guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set rain for each 50 km segment, and gear recommendations adapt to the conditions you enter.](https://www.tiktok.com/@handy_apps82/video/7716067052867407137) | 0 | 231 | 0 | 0 | 0 | 0 |
+| 2026-12-06 | Ready72h | pov | [The first hour of a blackout: a calm 5-step routine](https://www.instagram.com/reel/DgmKcTKhf0C/) | 7 | 9 | 0 | 0 | 0 | 0 |
+| 2026-12-02 | BikepackPilot | pov | [Riding in the heat on a self-supported trip: 5 calm, practical habits for hot days (start early and take a long midday break, sip regularly rather than waiting until you're thirsty, carry a little extra water between stops, use light layers and sun protection, and keep a flexible plan for shorter days). General comfort guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set heat for each 50 km segment and gear recommendations adapt to the conditions you enter.](https://www.tiktok.com/@handy_apps82/video/7714582758496013601) | 213 | 213 | 0 | 0 | 0 | 0 |
+| 2026-12-02 | Ready72h | question | [Documents ready in one waterproof folder](https://www.instagram.com/reel/Dgb3QPriNoR/) | 1 | 1 | 0 | 0 | 0 | 0 |
+| 2026-11-29 | BikepackPilot | myth | [Chain and drivetrain care on a multi-day trip: a 2-minute daily routine (wipe the chain, lube lightly, check for grit, quick look at bolts and tyres) and how to adapt it after wet or dusty days. Calm, practical on-screen text; general maintenance only; light product mention only.](https://www.tiktok.com/@handy_apps82/video/7713469548912971047) | 227 | 239 | 0 | 0 | 0 | 0 |
+| 2026-11-29 | Ready72h | pov | [Fridge and freezer in a power cut: what to eat first](https://www.instagram.com/reel/DgUI3dANNcu/) | 19 | 19 | 0 | 0 | 0 | 0 |
 | 2026-11-25 | BikepackPilot | pov | [Bike fit check before a long trip: 5 quick adjustments to prevent numb hands, sore knees and saddle pain on multi-day rides (saddle height and tilt, bar reach, cleat or pedal position, padding and contact points, and why you should do a loaded test ride a week before). Calm, practical on-screen text; general comfort guidance only, no medical advice; light product mention only.](https://www.tiktok.com/@handy_apps82/video/7711985328231386401) | 235 | 235 | 0 | 0 | 0 | 0 |
 | 2026-11-25 | Ready72h | number | [Safe light in a blackout: torches and headlamps instead of candles](https://www.instagram.com/reel/DgJ1tJrvW8Q/) | 8 | 10 | 0 | 0 | 0 | 0 |
-| 2026-11-22 | BikepackPilot | question | [Rest days on a multi-day bikepacking trip: when to schedule them and how to use them (laundry, resupply, bike check, sleep). Calm, practical on-screen text; light product mention only.](https://www.tiktok.com/@handy_apps82/video/7710871866973359392) | 238 | 253 | 0 | 0 | 0 | 0 |
+| 2026-11-22 | BikepackPilot | question | [Rest days on a multi-day bikepacking trip: when to schedule them and how to use them (laundry, resupply, bike check, sleep). Calm, practical on-screen text; light product mention only.](https://www.tiktok.com/@handy_apps82/video/7710871866973359392) | 239 | 253 | 0 | 0 | 0 | 0 |
 | 2026-11-22 | Ready72h | pov | [Who would check on you in a winter blackout? A 5-minute neighbour plan](https://www.instagram.com/reel/DgCHPu_kd-Q/) | 10 | 10 | 0 | 0 | 0 | 0 |
-| 2026-11-18 | BikepackPilot | pov | [Why 100 km on a map is not 100 km on the bike: how surface, heat, wind and rain change your riding day (and how to plan for it by splitting a route into 50 km segments)](https://www.tiktok.com/@handy_apps82/video/7709387626310012192) | 199 | 206 | 0 | 0 | 0 | 0 |
+| 2026-11-18 | BikepackPilot | pov | [Why 100 km on a map is not 100 km on the bike: how surface, heat, wind and rain change your riding day (and how to plan for it by splitting a route into 50 km segments)](https://www.tiktok.com/@handy_apps82/video/7709387626310012192) | 200 | 207 | 0 | 0 | 0 | 0 |
 | 2026-11-18 | Ready72h | myth | [Food without a stove or microwave during a power cut](https://www.instagram.com/reel/Df30IEcjQhS/) | 5 | 5 | 0 | 0 | 0 | 0 |
 | 2026-11-15 | BikepackPilot | number | [Navigation without signal: offline maps and backups](https://www.tiktok.com/@handy_apps82/video/7708274188833934625) | 249 | 255 | 0 | 0 | 0 | 0 |
 | 2026-11-15 | Ready72h | pov | [Charging your phone for 3 days without power](https://www.instagram.com/reel/DfwFvAAEcBE/) | 23 | 25 | 0 | 0 | 0 | 0 |
@@ -56,22 +60,22 @@
 
 | apka | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
-| BikepackPilot | 24 | 107 | 0.2 |
-| Ready72h | 25 | 15 | 0.1 |
+| BikepackPilot | 26 | 116 | 0.2 |
+| Ready72h | 27 | 15 | 0.1 |
 
 ## Średni zasięg wg: styl otwarcia
 
 | styl otwarcia | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
 | (przed testem) | 14 | 6 | 0.3 |
-| myth | 7 | 72 | 0.4 |
-| number | 7 | 102 | 0.1 |
-| pov | 14 | 91 | 0.0 |
-| question | 7 | 54 | 0.0 |
+| myth | 7 | 104 | 0.4 |
+| number | 8 | 89 | 0.1 |
+| pov | 16 | 94 | 0.0 |
+| question | 8 | 48 | 0.0 |
 
 ## Średni zasięg wg: forma
 
 | forma | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
-| pokaz slajdów | 28 | 58 | 0.2 |
-| rolka | 21 | 63 | 0.1 |
+| pokaz slajdów | 31 | 60 | 0.2 |
+| rolka | 22 | 71 | 0.1 |
