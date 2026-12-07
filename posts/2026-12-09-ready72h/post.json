@@ -1,0 +1,71 @@
+{
+  "app": "ready72h",
+  "platform": "instagram",
+  "format": "reel",
+  "style": "slideshow",
+  "hook_style": "myth",
+  "topic": "Battery radio: how you get official news when the internet is down",
+  "pillar": "value",
+  "publish_on": "2026-12-09",
+  "created_at": "2026-12-07T18:24:25+00:00",
+  "content": {
+    "format": "carousel",
+    "hook": "You don't need signal. You need a radio.",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "You don't need *signal*. You need a *radio*.",
+        "body": "How to get official news when the internet is down."
+      },
+      {
+        "kind": "point",
+        "title": "Pick *battery* or *hand-crank*",
+        "body": "Store spare batteries next to it. Test it every few months."
+      },
+      {
+        "kind": "point",
+        "title": "Write down your *station*",
+        "body": "Note the local public broadcaster's frequency on paper. Tune in once now."
+      },
+      {
+        "kind": "cta",
+        "title": "Your *72-hour plan*, fully offline",
+        "body": ""
+      }
+    ],
+    "caption": "Battery radio for official news when the internet is down: you don't need signal, you need a radio.\n\nWhen mobile networks are overloaded or the power is out, a simple radio still works. Public broadcasters are where authorities share official updates.\n\n3 calm steps:\n1. Choose a battery or hand-crank radio.\n2. Keep spare batteries with it and test it now and then.\n3. Write your local public station's frequency on paper and stick it to the radio.\n\nThen everyone in the household knows where to listen. Boring? Yes. Reliable? Also yes.\n\nDo you own a battery radio?\n\nFree calculators and guides: ready72h.com\nComment \"PLAN\" and I'll send you the link in DM — or tap the link in bio.",
+    "question": "Do you own a battery radio?",
+    "hashtags": [
+      "#batteryradio",
+      "#72hours",
+      "#poweroutage",
+      "#emergencypreparedness",
+      "#emergencyplan"
+    ],
+    "alt_text": "Carousel on getting official news without internet: use a battery or hand-crank radio, keep spare batteries, and write down your local public station's frequency.",
+    "sources_used": [
+      "MSB (Sweden) — 'In case of crisis or war' guidance",
+      "BBK (Germany) — emergency preparedness guide",
+      "RCB (Poland) — Rządowe Centrum Bezpieczeństwa guidance"
+    ]
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 9.5,
+    "music": "03-andriig-568209.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Hashtags #householdpreparedness and #blackoutprep are long or rarely used compound tags. I replaced them with #emergencypreparedness and #poweroutage, which are in common use.",
+        "Everything else checks out. The structure is right, product claims are within the approved facts, the advice is general and calm, the caption length and order are correct, and the CTA is exact."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}

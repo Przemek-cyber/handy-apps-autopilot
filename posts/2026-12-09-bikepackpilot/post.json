@@ -1,0 +1,61 @@
+{
+  "app": "bikepackpilot",
+  "platform": "tiktok",
+  "format": "reel",
+  "style": "reel",
+  "hook_style": "pov",
+  "topic": "Riding in headwinds on a self-supported trip: 5 calm habits for windy days (start early when wind is often lighter, ride at a steady effort instead of chasing speed, shorten the plan and expect fewer kilometres, use a lower, more compact riding position and keep loose gear strapped down, and plan shelter breaks at towns, tree lines or buildings). General comfort guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set wind for each 50 km segment and the app calculates realistic riding days, not just kilometres.",
+  "pillar": "value",
+  "publish_on": "2026-12-09",
+  "created_at": "2026-12-07T18:24:52+00:00",
+  "content": {
+    "format": "reel",
+    "hook": "POV: the headwind shows up at 10 am",
+    "scenes": [
+      {
+        "text": "POV: the *headwind* shows up at 10 am",
+        "seconds": 2,
+        "visual": "card"
+      },
+      {
+        "text": "Start early. Ride steady, not fast. Expect *fewer km*.",
+        "seconds": 3,
+        "visual": "card"
+      },
+      {
+        "text": "Set *wind* for each 50 km segment",
+        "seconds": 3,
+        "visual": "clip",
+        "clip": "set-surface-heat-wind-rain.mp4"
+      },
+      {
+        "text": "Stay low, strap gear down, plan *shelter breaks*",
+        "seconds": 2.8,
+        "visual": "card"
+      }
+    ],
+    "question": "What's your go-to headwind snack?",
+    "caption": "POV: headwind bikepacking tips for when the wind shows up mid-morning.\n\n5 calm habits for windy days:\n1. Start early. Wind is often lighter in the morning.\n2. Ride at a steady effort. Don't chase speed.\n3. Shorten the plan. Expect fewer kilometres.\n4. Stay low and compact. Keep loose gear strapped down.\n5. Plan shelter breaks at towns, tree lines or buildings.\n\nIn BikepackPilot you can set wind for each 50 km segment. It then calculates realistic riding days, not just kilometres.\n\nWhat's your go-to headwind snack?\n\nFree route plans with maps (Tour Divide, EuroVelo, Green Velo…): bikepackpilot.com/routes\nPlan your next trip at bikepackpilot.com (link in bio).",
+    "hashtags": [
+      "#bikepacking",
+      "#cyclingtips",
+      "#bikepackingtips",
+      "#cycletouring",
+      "#headwind"
+    ],
+    "alt_text": "Text video with bikepacking headwind tips: start early, ride steady, expect fewer km, stay low, plan shelter. Shows the app's wind setting per 50 km segment.",
+    "sources_used": []
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.8,
+    "music": "01-alex-morgan-578487.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}
