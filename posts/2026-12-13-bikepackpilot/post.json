@@ -1,0 +1,70 @@
+{
+  "app": "bikepackpilot",
+  "platform": "tiktok",
+  "format": "reel",
+  "style": "slideshow",
+  "hook_style": "question",
+  "topic": "Riding on rough gravel and unpaved surfaces on a self-supported trip: 5 calm habits for rough ground (choose a line early and look ahead rather than at your front wheel, keep a relaxed grip and loose elbows to absorb bumps, shift to an easier gear before climbs and loose sections, check tyre pressure suits your load and surface, and expect a slower pace and fewer kilometres per day). General comfort and technique guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set surface for each 50 km segment, the app calculates realistic riding days, not just kilometres, and gear recommendations adapt to the conditions you enter (e.g. rough surface).",
+  "pillar": "value",
+  "publish_on": "2026-12-13",
+  "created_at": "2026-12-10T18:24:41+00:00",
+  "content": {
+    "format": "carousel",
+    "hook": "How do you ride rough gravel without tensing up?",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Ride *rough gravel* without tensing up",
+        "body": "Calm habits for unpaved ground. Full list in caption."
+      },
+      {
+        "kind": "point",
+        "title": "*Look ahead*, stay loose",
+        "body": "Pick a line early. Relaxed grip, loose elbows. Shift easier before climbs."
+      },
+      {
+        "kind": "point",
+        "title": "Check tyres, *slow the plan*",
+        "body": "Pressure to suit load and surface. Expect fewer km. Set surface per 50 km segment.",
+        "clip": "set-surface-heat-wind-rain.mp4"
+      },
+      {
+        "kind": "cta",
+        "title": "Plan *realistic days*, not just km",
+        "body": ""
+      }
+    ],
+    "caption": "Ride rough gravel without tensing up: bikepacking tips for unpaved ground.\n\n1. Pick a line early. Look ahead, not at your front wheel.\n2. Keep a relaxed grip and loose elbows to absorb bumps.\n3. Shift to an easier gear before climbs and loose sections.\n4. Check tyre pressure suits your load and the surface.\n5. Expect a slower pace and fewer kilometres per day.\n\nIn BikepackPilot you can set the surface for each 50 km segment, and it calculates realistic riding days, not just kilometres.\n\nGravel, dirt or tarmac: what do you ride most?\n\nFree route plans with maps (Tour Divide, EuroVelo, Green Velo…): bikepackpilot.com/routes\nPlan your next trip at bikepackpilot.com (link in bio).",
+    "question": "Gravel, dirt or tarmac: what do you ride most?",
+    "hashtags": [
+      "#bikepacking",
+      "#gravelbikepacking",
+      "#gravelcycling",
+      "#bikepackingtips",
+      "#cycletouring"
+    ],
+    "alt_text": "Carousel on riding rough gravel: look ahead, stay loose, check tyre pressure, expect fewer kilometres. Shows the app's surface setting per 50 km segment.",
+    "sources_used": []
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.1,
+    "music": "09-nastelbom-507938.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Cover title is 9 words; the limit is 8.",
+        "Cover body promises '5 calm habits', but the carousel only shows 2 point slides. It now points to the caption for the full list.",
+        "TikTok caption first line was long. Made it shorter and more keyword-focused.",
+        "Everything else passes: product claims are approved, advice is general and safe, tone is calm, the question is easy to answer, the hashtags are fine, and the CTA and routes line are correct."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}

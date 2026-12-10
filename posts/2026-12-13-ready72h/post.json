@@ -1,0 +1,72 @@
+{
+  "app": "ready72h",
+  "platform": "instagram",
+  "format": "reel",
+  "style": "reel",
+  "hook_style": "pov",
+  "topic": "Water when the power is out: what stops working at home",
+  "pillar": "value",
+  "publish_on": "2026-12-13",
+  "created_at": "2026-12-10T18:23:57+00:00",
+  "content": {
+    "format": "reel",
+    "hook": "POV: power's out. You turn the tap.",
+    "scenes": [
+      {
+        "text": "POV: power's out. You turn the *tap*.",
+        "seconds": 2.0,
+        "visual": "card"
+      },
+      {
+        "text": "Pumps, electric kettle, electric hot water: they may *stop working*.",
+        "seconds": 3.0,
+        "visual": "card"
+      },
+      {
+        "text": "Store *9 litres* per person for 72 hours. Tick it off.",
+        "seconds": 3.0,
+        "visual": "clip",
+        "clip": "checklist-water-supplies.mp4"
+      },
+      {
+        "text": "Sort your water *before* the lights go out.",
+        "seconds": 2.5,
+        "visual": "card"
+      }
+    ],
+    "caption": "POV: power's out. You turn the tap. Water during a power outage: what may stop working at home.\n\nIn a longer outage, pressure pumps in taller buildings can stop. So can electric kettles, electric hot water and cooking on an electric hob. Tap water may slow down or stop.\n\nCalm fix: store drinking water in advance. A simple rule from official guidance is about 3 litres per person per day, so 9 litres per person for 72 hours. Keep it somewhere easy to reach.\n\nWhich floor do you live on?\n\nFree calculators and guides: ready72h.com\nComment \"PLAN\" and I'll send you the link in DM — or tap the link in bio.",
+    "question": "Which floor do you live on?",
+    "hashtags": [
+      "#emergencypreparedness",
+      "#poweroutage",
+      "#emergencywater",
+      "#72hourkit",
+      "#preparedness"
+    ],
+    "alt_text": "Text reel: when the power is out, pumps and electric kettles may stop. App water checklist shows 9 litres per person for 72 hours.",
+    "sources_used": [
+      "MSB",
+      "BBK",
+      "RCB"
+    ]
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.5,
+    "music": "10-nastelbom-602445.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Several hashtags look invented or barely used on Instagram (#powercutprep, #72hoursready, #blackoutpreparedness, #householdpreparedness). Replaced with established niche tags.",
+        "Everything else checks out: the product claims match the approved facts, the water advice is general and calm, the structure and timing are correct, and the caption length and CTA are correct."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}
