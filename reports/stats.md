@@ -1,9 +1,13 @@
-# Statystyki Handy Apps · 2026-12-06
+# Statystyki Handy Apps · 2026-12-13
 
 | Data | Apka | Styl otwarcia | Temat | Zasięg | Wyśw. | Polub. | Kom. | Zapis. | Udost. |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 | BikepackPilot | number | [Riding in the rain on a self-supported trip: 5 calm habits for wet days (keep one dry layer that never gets packed wet, use a stuff sack or dry bag liner for sleeping gear and electronics, lower tyre pressure slightly only if your tyres and surface suit it and brake earlier because stopping takes longer, stop for a warm snack and change into dry clothes at the first break rather than waiting, and plan a shorter day or an indoor stop when it keeps pouring). General comfort guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set rain for each 50 km segment, and gear recommendations adapt to the conditions you enter.](https://www.tiktok.com/@handy_apps82/video/7716067052867407137) | 0 | 231 | 0 | 0 | 0 | 0 |
-| 2026-12-06 | Ready72h | pov | [The first hour of a blackout: a calm 5-step routine](https://www.instagram.com/reel/DgmKcTKhf0C/) | 7 | 9 | 0 | 0 | 0 | 0 |
+| 2026-12-13 | BikepackPilot | question | [Riding on rough gravel and unpaved surfaces on a self-supported trip: 5 calm habits for rough ground (choose a line early and look ahead rather than at your front wheel, keep a relaxed grip and loose elbows to absorb bumps, shift to an easier gear before climbs and loose sections, check tyre pressure suits your load and surface, and expect a slower pace and fewer kilometres per day). General comfort and technique guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set surface for each 50 km segment, the app calculates realistic riding days, not just kilometres, and gear recommendations adapt to the conditions you enter (e.g. rough surface).](https://www.tiktok.com/@handy_apps82/video/7718664439997680929) | 0 | 228 | 0 | 0 | 0 | 0 |
+| 2026-12-13 | Ready72h | pov | [Water when the power is out: what stops working at home](https://www.instagram.com/reel/Dg4L64jh03_/) | 8 | 10 | 0 | 0 | 0 | 0 |
+| 2026-12-09 | BikepackPilot | pov | [Riding in headwinds on a self-supported trip: 5 calm habits for windy days (start early when wind is often lighter, ride at a steady effort instead of chasing speed, shorten the plan and expect fewer kilometres, use a lower, more compact riding position and keep loose gear strapped down, and plan shelter breaks at towns, tree lines or buildings). General comfort guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set wind for each 50 km segment and the app calculates realistic riding days, not just kilometres.](https://www.tiktok.com/@handy_apps82/video/7717180354498399527) | 197 | 197 | 0 | 0 | 0 | 0 |
+| 2026-12-09 | Ready72h | myth | [Battery radio: how you get official news when the internet is down](https://www.instagram.com/reel/Dgt4zP_uQjQ/) | 10 | 13 | 0 | 0 | 0 | 0 |
+| 2026-12-06 | BikepackPilot | number | [Riding in the rain on a self-supported trip: 5 calm habits for wet days (keep one dry layer that never gets packed wet, use a stuff sack or dry bag liner for sleeping gear and electronics, lower tyre pressure slightly only if your tyres and surface suit it and brake earlier because stopping takes longer, stop for a warm snack and change into dry clothes at the first break rather than waiting, and plan a shorter day or an indoor stop when it keeps pouring). General comfort guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set rain for each 50 km segment, and gear recommendations adapt to the conditions you enter.](https://www.tiktok.com/@handy_apps82/video/7716067052867407137) | 231 | 236 | 0 | 0 | 0 | 0 |
+| 2026-12-06 | Ready72h | pov | [The first hour of a blackout: a calm 5-step routine](https://www.instagram.com/reel/DgmKcTKhf0C/) | 12 | 13 | 0 | 0 | 0 | 0 |
 | 2026-12-02 | BikepackPilot | pov | [Riding in the heat on a self-supported trip: 5 calm, practical habits for hot days (start early and take a long midday break, sip regularly rather than waiting until you're thirsty, carry a little extra water between stops, use light layers and sun protection, and keep a flexible plan for shorter days). General comfort guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set heat for each 50 km segment and gear recommendations adapt to the conditions you enter.](https://www.tiktok.com/@handy_apps82/video/7714582758496013601) | 213 | 213 | 0 | 0 | 0 | 0 |
 | 2026-12-02 | Ready72h | question | [Documents ready in one waterproof folder](https://www.instagram.com/reel/Dgb3QPriNoR/) | 1 | 1 | 0 | 0 | 0 | 0 |
 | 2026-11-29 | BikepackPilot | myth | [Chain and drivetrain care on a multi-day trip: a 2-minute daily routine (wipe the chain, lube lightly, check for grit, quick look at bolts and tyres) and how to adapt it after wet or dusty days. Calm, practical on-screen text; general maintenance only; light product mention only.](https://www.tiktok.com/@handy_apps82/video/7713469548912971047) | 227 | 239 | 0 | 0 | 0 | 0 |
@@ -60,22 +64,22 @@
 
 | apka | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
-| BikepackPilot | 26 | 116 | 0.2 |
-| Ready72h | 27 | 15 | 0.1 |
+| BikepackPilot | 28 | 123 | 0.2 |
+| Ready72h | 29 | 14 | 0.1 |
 
 ## Średni zasięg wg: styl otwarcia
 
 | styl otwarcia | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
 | (przed testem) | 14 | 6 | 0.3 |
-| myth | 7 | 104 | 0.4 |
-| number | 8 | 89 | 0.1 |
-| pov | 16 | 94 | 0.0 |
-| question | 8 | 48 | 0.0 |
+| myth | 8 | 93 | 0.4 |
+| number | 8 | 118 | 0.1 |
+| pov | 18 | 95 | 0.0 |
+| question | 9 | 42 | 0.0 |
 
 ## Średni zasięg wg: forma
 
 | forma | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
-| pokaz slajdów | 31 | 60 | 0.2 |
-| rolka | 22 | 71 | 0.1 |
+| pokaz slajdów | 33 | 64 | 0.2 |
+| rolka | 24 | 73 | 0.1 |
