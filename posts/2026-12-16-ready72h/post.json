@@ -1,0 +1,72 @@
+{
+  "app": "ready72h",
+  "platform": "instagram",
+  "format": "reel",
+  "style": "slideshow",
+  "hook_style": "number",
+  "topic": "Keeping warm overnight without power: layers, one room, safe habits",
+  "pillar": "value",
+  "publish_on": "2026-12-16",
+  "created_at": "2026-12-14T18:24:47+00:00",
+  "content": {
+    "format": "carousel",
+    "hook": "3 thin layers beat 1 thick one.",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "*3 thin layers* beat 1 thick one",
+        "body": "Staying warm overnight without power. Calm, simple, safe."
+      },
+      {
+        "kind": "point",
+        "title": "Layer up, *shrink your space*",
+        "body": "Thin layers, hat, dry socks. Pick one small room, close doors, share blankets."
+      },
+      {
+        "kind": "point",
+        "title": "Keep it *safe*",
+        "body": "Never burn grills or camping stoves indoors. Carbon monoxide is the real danger. Warm drinks help."
+      },
+      {
+        "kind": "cta",
+        "title": "Plan your first *72 hours*",
+        "body": ""
+      }
+    ],
+    "caption": "3 thin layers beat 1 thick one: how to keep warm overnight without power.\n\nHeat leaves a big room fast. So make your space smaller.\n\n1. Wear thin layers, plus a hat and dry socks.\n2. Pick one small room. Close the doors and hang blankets over the windows.\n3. Share the room and the blankets. Warm drinks and a little movement help too.\n4. Stay safe: never use a grill, camping stove or gas oven for heat indoors. Carbon monoxide is the real danger.\n\nBoring? Yes. It works.\n\nWool socks or a warm hat — which first?\n\nFree calculators and guides: ready72h.com\nComment \"PLAN\" and I'll send you the link in DM — or tap the link in bio.",
+    "question": "Wool socks or a warm hat — which first?",
+    "hashtags": [
+      "#poweroutagetips",
+      "#blackoutprep",
+      "#72hours",
+      "#emergencypreparedness",
+      "#winterpreparedness"
+    ],
+    "alt_text": "Carousel on keeping warm overnight without power: wear thin layers, stay in one small room, and avoid unsafe indoor heating like grills or camping stoves.",
+    "sources_used": [
+      "MSB (Sweden) — 'In case of crisis or war' guidance",
+      "BBK (Germany) — emergency preparedness guide",
+      "RCB (Poland) — Rządowe Centrum Bezpieczeństwa guidance"
+    ]
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.3,
+    "music": "04-apalonbeats-2-576256.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Carousel has 5 slides; format requires exactly 4 (cover, point, point, cta). Merged the layers and one-room slides.",
+        "Clip apartment-vs-house-advice.mp4 does not clearly match the warmth/safety text; removed it.",
+        "Safety slide now names carbon monoxide explicitly and drops the vague 'fresh air'."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}
