@@ -1,0 +1,72 @@
+{
+  "app": "ready72h",
+  "platform": "instagram",
+  "format": "reel",
+  "style": "slideshow",
+  "hook_style": "pov",
+  "topic": "Flood basics for households: a calm checklist for before, during and after (know your local warnings, move valuables up, keep the go-bag by the door, never walk or drive through floodwater, check official advice before returning home). On-screen text only, general guidance in line with MSB, BBK and RCB, light mention of the free guides.",
+  "pillar": "value",
+  "publish_on": "2026-12-20",
+  "created_at": "2026-12-17T14:28:39+00:00",
+  "content": {
+    "format": "carousel",
+    "hook": "POV: a flood warning just hit your phone",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "POV: a *flood warning* hits your phone",
+        "body": "A calm checklist: before, during, after."
+      },
+      {
+        "kind": "point",
+        "title": "*Before*: prepare quietly",
+        "body": "Know your local warnings. Move valuables up. Keep the go-bag by the door.",
+        "clip": "go-bag-15-minutes.mp4"
+      },
+      {
+        "kind": "point",
+        "title": "*During* and *after*: be patient",
+        "body": "Never walk or drive through floodwater. Check official advice before returning home."
+      },
+      {
+        "kind": "cta",
+        "title": "A calm plan for the *first 72 hours*",
+        "body": ""
+      }
+    ],
+    "caption": "POV: a flood warning hits your phone. Here is a calm flood preparedness checklist for your household.\n\nBefore: find out how your local authorities send warnings. Move valuables and important papers to a higher shelf. Keep your go-bag by the door.\n\nDuring: never walk or drive through floodwater. It's deeper and faster than it looks.\n\nAfter: wait for official advice before you go back home.\n\nSave this for later. Simple steps, done early, make the day calmer.\n\nIs your go-bag by the door right now?\n\nFree calculators and guides: ready72h.com\nComment \"PLAN\" and I'll send you the link in DM — or tap the link in bio.",
+    "question": "Is your go-bag by the door right now?",
+    "hashtags": [
+      "#floodpreparedness",
+      "#72hourkit",
+      "#gobag",
+      "#householdpreparedness",
+      "#emergencyplanning"
+    ],
+    "alt_text": "Carousel with a calm household flood checklist: before (warnings, valuables up, go-bag by the door), during and after (avoid floodwater, wait for official advice).",
+    "sources_used": [
+      "MSB (Sweden) — 'In case of crisis or war' guidance",
+      "BBK (Germany) — emergency preparedness guide",
+      "RCB (Poland) — Rządowe Centrum Bezpieczeństwa guidance"
+    ]
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 9.7,
+    "music": "18-sub_clair-luxury-550484.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Hashtag #72hourskit is a non-standard variant; the commonly used tag is #72hourkit. Replaced.",
+        "Everything else passes: structure, word counts, advice is general and safe, no fear-mongering, no unapproved product claims, the question is easy to answer, and the caption ends with the free line and then the CTA."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}

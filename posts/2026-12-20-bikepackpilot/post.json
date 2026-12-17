@@ -1,0 +1,60 @@
+{
+  "app": "bikepackpilot",
+  "platform": "tiktok",
+  "format": "reel",
+  "style": "slideshow",
+  "hook_style": "myth",
+  "topic": "Camp spot basics for self-supported bikepacking: 5 calm habits for choosing where to sleep (start looking for a spot while there is still plenty of daylight, check local rules and prefer official campsites or places where camping is clearly allowed, choose flat, well-drained ground away from dry riverbeds and lone trees, keep your camp tidy and leave no trace so it looks untouched in the morning, and keep a backup option like a nearby campsite or lodging in case the plan changes). General, widely agreed guidance only, no medical advice, no fear tone. On-screen text carries the message, faceless. Light product mention only: the app helps you find lodging nearby, and you can plan a self-supported route in minutes. Include the free route plans line and CTA as specified. TikTok caption with a short punchy first line and 3-5 hashtags.",
+  "pillar": "value",
+  "publish_on": "2026-12-20",
+  "created_at": "2026-12-17T14:29:11+00:00",
+  "content": {
+    "format": "carousel",
+    "hook": "Good camp spots aren't luck. They're habits.",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Good camp spots aren't luck. They're *habits*.",
+        "body": "5 calm habits for choosing where to sleep."
+      },
+      {
+        "kind": "point",
+        "title": "Look early. Check the *rules*.",
+        "body": "Start while daylight is plentiful. Prefer official campsites or places where camping is clearly allowed."
+      },
+      {
+        "kind": "point",
+        "title": "Flat ground. *Leave no trace*.",
+        "body": "Choose flat, well-drained ground, away from dry riverbeds and lone trees. Leave it looking untouched."
+      },
+      {
+        "kind": "cta",
+        "title": "Keep a *backup* option",
+        "body": "Find lodging nearby. Plan in minutes."
+      }
+    ],
+    "caption": "Bikepacking camp spot tips: good sleep is a habit, not luck.\n\n5 calm habits for choosing where to sleep:\n1. Start looking while there's still plenty of daylight.\n2. Check local rules. Prefer official campsites or places where camping is clearly allowed.\n3. Pick flat, well-drained ground, away from dry riverbeds and lone trees.\n4. Keep camp tidy and leave no trace, so it looks untouched in the morning.\n5. Keep a backup, like a nearby campsite or lodging, in case plans change.\n\nBikepackPilot can help you find lodging nearby, and you can plan a self-supported route in minutes.\n\nCampsite or quiet spot: what's your pick?\n\nFree route plans with maps (Tour Divide, EuroVelo, Green Velo…): bikepackpilot.com/routes\nPlan your next trip at bikepackpilot.com (link in bio).",
+    "question": "Campsite or quiet spot: what's your pick?",
+    "hashtags": [
+      "#bikepacking",
+      "#bikepackingtips",
+      "#cycletouring",
+      "#bikepackingadventure",
+      "#campingtips"
+    ],
+    "alt_text": "Four-slide bikepacking guide: 5 calm habits for choosing a camp spot, covering daylight, local rules, flat ground, leave no trace and a backup option.",
+    "sources_used": []
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.6,
+    "music": "15-paulyudin-482400.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}
