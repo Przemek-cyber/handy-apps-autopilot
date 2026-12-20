@@ -1,8 +1,12 @@
-# Statystyki Handy Apps · 2026-12-13
+# Statystyki Handy Apps · 2026-12-20
 
 | Data | Apka | Styl otwarcia | Temat | Zasięg | Wyśw. | Polub. | Kom. | Zapis. | Udost. |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | BikepackPilot | question | [Riding on rough gravel and unpaved surfaces on a self-supported trip: 5 calm habits for rough ground (choose a line early and look ahead rather than at your front wheel, keep a relaxed grip and loose elbows to absorb bumps, shift to an easier gear before climbs and loose sections, check tyre pressure suits your load and surface, and expect a slower pace and fewer kilometres per day). General comfort and technique guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set surface for each 50 km segment, the app calculates realistic riding days, not just kilometres, and gear recommendations adapt to the conditions you enter (e.g. rough surface).](https://www.tiktok.com/@handy_apps82/video/7718664439997680929) | 0 | 228 | 0 | 0 | 0 | 0 |
+| 2026-12-20 | BikepackPilot | myth | [Camp spot basics for self-supported bikepacking: 5 calm habits for choosing where to sleep (start looking for a spot while there is still plenty of daylight, check local rules and prefer official campsites or places where camping is clearly allowed, choose flat, well-drained ground away from dry riverbeds and lone trees, keep your camp tidy and leave no trace so it looks untouched in the morning, and keep a backup option like a nearby campsite or lodging in case the plan changes). General, widely agreed guidance only, no medical advice, no fear tone. On-screen text carries the message, faceless. Light product mention only: the app helps you find lodging nearby, and you can plan a self-supported route in minutes. Include the free route plans line and CTA as specified. TikTok caption with a short punchy first line and 3-5 hashtags.](https://www.tiktok.com/@handy_apps82/video/7721262269232893217) | 0 | 129 | 0 | 0 | 0 | 0 |
+| 2026-12-20 | Ready72h | pov | [Flood basics for households: a calm checklist for before, during and after (know your local warnings, move valuables up, keep the go-bag by the door, never walk or drive through floodwater, check official advice before returning home). On-screen text only, general guidance in line with MSB, BBK and RCB, light mention of the free guides.](https://www.instagram.com/reel/DhKNmY9KPxA/) | 1 | 1 | 0 | 0 | 0 | 0 |
+| 2026-12-16 | BikepackPilot | pov | [Solo bikepacking safety habits: 5 calm routines for riding self-supported alone (share your rough route and daily end point with someone you trust, set a simple daily check-in time, keep phone charged and a paper or offline backup of key info, aim to arrive at your stop with daylight to spare, and trust your gut: change plans if a spot or situation feels off). General, widely agreed guidance only, no medical advice, no fear tone. On-screen text carries the message. Light product mention only: one-tap location check-in for peace of mind, and your data stays on your device.](https://www.tiktok.com/@handy_apps82/video/7719778330165202215) | 237 | 239 | 0 | 0 | 0 | 0 |
+| 2026-12-16 | Ready72h | number | [Keeping warm overnight without power: layers, one room, safe habits](https://www.instagram.com/reel/Dg_6leXMy1v/) | 17 | 17 | 0 | 0 | 0 | 0 |
+| 2026-12-13 | BikepackPilot | question | [Riding on rough gravel and unpaved surfaces on a self-supported trip: 5 calm habits for rough ground (choose a line early and look ahead rather than at your front wheel, keep a relaxed grip and loose elbows to absorb bumps, shift to an easier gear before climbs and loose sections, check tyre pressure suits your load and surface, and expect a slower pace and fewer kilometres per day). General comfort and technique guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set surface for each 50 km segment, the app calculates realistic riding days, not just kilometres, and gear recommendations adapt to the conditions you enter (e.g. rough surface).](https://www.tiktok.com/@handy_apps82/video/7718664439997680929) | 215 | 228 | 0 | 0 | 0 | 0 |
 | 2026-12-13 | Ready72h | pov | [Water when the power is out: what stops working at home](https://www.instagram.com/reel/Dg4L64jh03_/) | 8 | 10 | 0 | 0 | 0 | 0 |
 | 2026-12-09 | BikepackPilot | pov | [Riding in headwinds on a self-supported trip: 5 calm habits for windy days (start early when wind is often lighter, ride at a steady effort instead of chasing speed, shorten the plan and expect fewer kilometres, use a lower, more compact riding position and keep loose gear strapped down, and plan shelter breaks at towns, tree lines or buildings). General comfort guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set wind for each 50 km segment and the app calculates realistic riding days, not just kilometres.](https://www.tiktok.com/@handy_apps82/video/7717180354498399527) | 197 | 197 | 0 | 0 | 0 | 0 |
 | 2026-12-09 | Ready72h | myth | [Battery radio: how you get official news when the internet is down](https://www.instagram.com/reel/Dgt4zP_uQjQ/) | 10 | 13 | 0 | 0 | 0 | 0 |
@@ -51,7 +55,7 @@
 | 2026-10-20 | Ready72h | question | [72-hour food that needs no cooking](https://www.instagram.com/reel/DetCbxdErws/) | 6 | 7 | 0 | 0 | 0 | 0 |
 | 2026-10-19 | BikepackPilot | – | [Resupply planning: food between towns](https://www.instagram.com/reel/DeqduSlGyp4/) | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-10-19 | BikepackPilot | – | [Planning water stops on a self-supported route](https://www.tiktok.com/@handy_apps82/video/7698425753028857120) | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-10-18 | Ready72h | – | [Why keep some cash at home for a blackout](https://www.instagram.com/reel/Deoa-uqET8t/) | 14 | 15 | 0 | 0 | 0 | 0 |
+| 2026-10-18 | Ready72h | – | [Why keep some cash at home for a blackout](https://www.instagram.com/reel/Deoa-uqET8t/) | 15 | 16 | 0 | 0 | 0 | 0 |
 | 2026-10-17 | BikepackPilot | – | [Daily distance: planning realistic stages](https://www.instagram.com/reel/DelT8vQktt0/) | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-10-16 | BikepackPilot | – | [5 things to leave at home on your first bikepacking trip](https://www.instagram.com/reel/DeivO9AiGjC/) | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-10-16 | Ready72h | – | [The 15-minute evacuation bag: what goes in first](https://www.instagram.com/reel/DejReafDVck/) | 11 | 13 | 0 | 0 | 0 | 0 |
@@ -64,22 +68,22 @@
 
 | apka | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
-| BikepackPilot | 28 | 123 | 0.2 |
-| Ready72h | 29 | 14 | 0.1 |
+| BikepackPilot | 30 | 130 | 0.2 |
+| Ready72h | 31 | 14 | 0.1 |
 
 ## Średni zasięg wg: styl otwarcia
 
 | styl otwarcia | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
 | (przed testem) | 14 | 6 | 0.3 |
-| myth | 8 | 93 | 0.4 |
-| number | 8 | 118 | 0.1 |
-| pov | 18 | 95 | 0.0 |
-| question | 9 | 42 | 0.0 |
+| myth | 9 | 82 | 0.3 |
+| number | 9 | 107 | 0.1 |
+| pov | 20 | 97 | 0.0 |
+| question | 9 | 66 | 0.0 |
 
 ## Średni zasięg wg: forma
 
 | forma | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
-| pokaz slajdów | 33 | 64 | 0.2 |
-| rolka | 24 | 73 | 0.1 |
+| pokaz slajdów | 36 | 65 | 0.1 |
+| rolka | 25 | 80 | 0.1 |
