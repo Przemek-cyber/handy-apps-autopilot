@@ -1,0 +1,73 @@
+{
+  "app": "ready72h",
+  "platform": "instagram",
+  "format": "reel",
+  "style": "reel",
+  "hook_style": "question",
+  "topic": "Network blackout at home: a calm 5-minute check of what still works (mobile signal, Wi-Fi, landline, card payments, radio) and what to do instead. Simple on-screen text only, general guidance in line with MSB, BBK and RCB: keep a battery radio for official news, agree a meeting point and a paper contact list, keep some cash, save offline maps, and don't flood emergency lines with non-urgent calls. Light mention of the free guides at ready72h.com.",
+  "pillar": "value",
+  "publish_on": "2026-12-23",
+  "created_at": "2026-12-21T16:56:47+00:00",
+  "content": {
+    "format": "reel",
+    "hook": "What still works when the network drops?",
+    "scenes": [
+      {
+        "text": "What still works when the *network* drops?",
+        "seconds": 2.0,
+        "visual": "card"
+      },
+      {
+        "text": "Agree a *meeting point*. Keep a paper contact list.",
+        "seconds": 2.8,
+        "visual": "clip",
+        "clip": "family-communication-plan.mp4"
+      },
+      {
+        "text": "Keep some *cash*. Card payments may fail.",
+        "seconds": 2.8,
+        "visual": "clip",
+        "clip": "go-bag-15-minutes.mp4"
+      },
+      {
+        "text": "Battery *radio* for news. Calls for emergencies only.",
+        "seconds": 2.6,
+        "visual": "card"
+      }
+    ],
+    "caption": "What still works at home in a network blackout? Try this calm 5-minute check.\n\nMobile signal? Wi-Fi? Landline? Card payments? Radio? Note what works and what doesn't.\n\nWhat to do instead, in line with MSB, BBK and RCB guidance:\n• Keep a battery radio for official news\n• Agree a meeting point and keep a paper contact list\n• Keep some cash in small notes\n• Save offline maps of your area\n• Don't flood emergency lines with non-urgent calls\n\nFive minutes now saves a lot of guessing later.\n\nWhich would you miss first: signal, Wi-Fi or card payments?\n\nFree calculators and guides: ready72h.com\nComment \"PLAN\" and I'll send you the link in DM — or tap the link in bio.",
+    "question": "Which would you miss first: signal, Wi-Fi or card payments?",
+    "hashtags": [
+      "#emergencypreparedness",
+      "#blackoutprep",
+      "#72hourkit",
+      "#batteryradio",
+      "#preparedness"
+    ],
+    "alt_text": "Text reel on network blackout prep: agree a meeting point, keep paper contacts and cash, use a battery radio, call only in emergencies.",
+    "sources_used": [
+      "MSB",
+      "BBK",
+      "RCB"
+    ]
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.2,
+    "music": "17-sigmamusicart-514564.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Hashtags weak/not clearly established on Instagram: #householdpreparedness, #offlineprep and #72hours are rarely used or look like invented compounds. Replaced with established preparedness tags.",
+        "Everything else checks out: structure (4 scenes, 10.2 s), clips match text, no product claims beyond approved facts, calm tone, safe general advice, caption length, question on its own line, correct closing lines, no PLAN keyword in the final scene."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}
