@@ -1,0 +1,68 @@
+{
+  "app": "bikepackpilot",
+  "platform": "tiktok",
+  "format": "reel",
+  "style": "slideshow",
+  "hook_style": "number",
+  "topic": "Riding in cold and early-morning conditions on a self-supported trip: 5 calm habits for chilly starts (layer up with thin, easy-to-remove layers instead of one thick one, keep your hands, feet and head warm first since they cool fastest, have a warm drink or snack ready before you roll out, add or shed a layer at the first small climb so you don't sweat and then cool down, and keep a dry spare layer for camp that stays out of your riding kit). General comfort guidance only, no medical advice, no fear tone. On-screen text carries the message, faceless. Light product mention only: you can set surface, heat, wind and rain for each 50 km segment, and gear recommendations adapt to the conditions you enter. Include the free route plans line and CTA as specified. TikTok caption with a short punchy first line and 3-5 hashtags.",
+  "pillar": "value",
+  "publish_on": "2026-12-27",
+  "created_at": "2026-12-24T14:55:40+00:00",
+  "content": {
+    "format": "carousel",
+    "hook": "3 body parts chill first. Start there.",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "*3 body parts* chill first. Start there.",
+        "body": "Calm habits for cold, early bikepacking starts."
+      },
+      {
+        "kind": "point",
+        "title": "Layer *thin*. Warm the edges.",
+        "body": "Thin layers beat one thick one. Warm hands, feet and head first. Warm drink before you roll."
+      },
+      {
+        "kind": "point",
+        "title": "Adjust at the *first climb*",
+        "body": "Add or shed early so you don't sweat, then cool. Keep a dry spare for camp."
+      },
+      {
+        "kind": "cta",
+        "title": "Plan for the *chill*",
+        "body": "Set conditions per 50 km segment."
+      }
+    ],
+    "caption": "Cold morning bikepacking tips: 3 spots cool fastest. Hands, feet and head.\n\n5 calm habits for chilly starts on a self-supported trip:\n1. Layer thin, easy-to-remove layers instead of one thick one.\n2. Warm hands, feet and head first.\n3. Have a warm drink or snack ready before you roll out.\n4. Add or shed a layer at the first small climb, so you don't sweat and then cool down.\n5. Keep a dry spare layer for camp, out of your riding kit.\n\nIn BikepackPilot you can set surface, heat, wind and rain for each 50 km segment, and gear recommendations adapt to the conditions you enter.\n\nWhat's your go-to cold-morning layer?\n\nFree route plans with maps (Tour Divide, EuroVelo, Green Velo…): bikepackpilot.com/routes\nPlan your next trip at bikepackpilot.com (link in bio).",
+    "question": "What's your go-to cold-morning layer?",
+    "hashtags": [
+      "#bikepacking",
+      "#bikepackingtips",
+      "#cyclingtips",
+      "#cycletouring",
+      "#gravelbike"
+    ],
+    "alt_text": "Slideshow with calm habits for cold bikepacking mornings: layer thin, warm hands, feet and head first, adjust at the first climb, plan for conditions.",
+    "sources_used": []
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.6,
+    "music": "01-alex-morgan-578487.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Cover and alt text promise '5 calm habits', but the carousel has only 2 point slides. This is misleading, so the cover and alt text now avoid a number.",
+        "The clip on slide 3 (set surface/heat/wind/rain) doesn't match the slide text about adjusting layers at the first climb. Removed it.",
+        "#gravelbikepacking and #touringcyclist are weak or rarely used on TikTok. Replaced with #cycletouring and #gravelbike."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}

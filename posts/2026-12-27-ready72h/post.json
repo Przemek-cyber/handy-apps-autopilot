@@ -1,0 +1,81 @@
+{
+  "app": "ready72h",
+  "platform": "instagram",
+  "format": "reel",
+  "style": "slideshow",
+  "hook_style": "pov",
+  "topic": "Cooking safely during a power cut: a calm checklist for the right way to heat water and food without a stove. Cover: use only equipment designed for the space you're in, never use a grill, camp stove or gas heater indoors (carbon monoxide risk), ventilate, keep a lid and a fire extinguisher or blanket nearby, don't leave heat sources unattended, and keep a few no-cook options as backup. On-screen text only, general guidance in line with MSB, BBK and RCB, no product pitch beyond a light mention of the free guides at ready72h.com.",
+  "pillar": "value",
+  "publish_on": "2026-12-27",
+  "created_at": "2026-12-24T14:54:50+00:00",
+  "content": {
+    "format": "carousel",
+    "hook": "POV: the power's out and dinner's raw",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "POV: the power's out and *dinner's raw*",
+        "body": "A calm checklist for heating food and water safely."
+      },
+      {
+        "kind": "point",
+        "title": "Never *indoors*: grills, camp stoves, outdoor heaters",
+        "body": "Carbon monoxide is invisible. Only use appliances made for indoor use."
+      },
+      {
+        "kind": "point",
+        "title": "Heat with *care*",
+        "body": "Ventilate. Keep a lid and a fire blanket or extinguisher close. Never leave heat unattended."
+      },
+      {
+        "kind": "cta",
+        "title": "Keep *no-cook* backups ready",
+        "body": "Bread, tinned food, nut butter, crackers."
+      }
+    ],
+    "caption": "POV: the power's out and dinner's raw. Here is how to heat food safely during a power cut.\n\nA calm checklist:\n• Never use a grill, camp stove or outdoor heater indoors. Carbon monoxide can't be seen or smelled.\n• Only use appliances made for indoor use.\n• Ventilate the room.\n• Keep a lid, and a fire blanket or extinguisher, within reach.\n• Never leave a heat source unattended.\n• Keep a few no-cook options as backup: bread, tinned food, nut butter, crackers.\n\nSimple, general guidance in the spirit of MSB, BBK and RCB advice.\n\nWhat's your no-cook backup meal?\n\nFree calculators and guides: ready72h.com\nComment \"PLAN\" and I'll send you the link in DM — or tap the link in bio.",
+    "question": "What's your no-cook backup meal?",
+    "hashtags": [
+      "#powercut",
+      "#blackoutpreparedness",
+      "#72hours",
+      "#householdpreparedness",
+      "#carbonmonoxidesafety"
+    ],
+    "alt_text": "Carousel on heating food safely in a power cut: never use grills or camp stoves indoors, ventilate, keep a lid and fire blanket close, never leave heat unattended, keep no-cook food.",
+    "sources_used": [
+      "MSB (Sweden) — 'In case of crisis or war' guidance",
+      "BBK (Germany) — emergency preparedness guide",
+      "RCB (Poland) — Rządowe Centrum Bezpieczeństwa guidance"
+    ]
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.2,
+    "music": "13-nastelbom-theme-617067.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Final slide title promises 'a few no-cook backups' but shows nothing, so it's a tease with no value. Added the actual examples.",
+        "Slide 3 says 'blanket or extinguisher'. It should say fire blanket, because a plain blanket near heat is unsafe.",
+        "Caption line 1 says 'without a stove'. That clashes with the advice about camp stoves and grills, so I reworded it.",
+        "Hashtag #powercutprep is an invented compound that few people use. Replaced with #powercut."
+      ]
+    },
+    {
+      "verdict": "fix",
+      "issues": [
+        "Safety wording is contradictory: 'use only equipment designed for the space you're in' sits next to 'never use a gas heater indoors', although some gas heaters are made for indoor use. Reworded to 'outdoor' equipment and 'only appliances made for indoor use'.",
+        "'Heat with care' slide and the caption are otherwise fine, but the advice is softened to 'general guidance, in the spirit of' the agencies so it doesn't over-claim exact alignment.",
+        "Structure, word counts, CTA, caption order, question and hashtags are OK."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}
