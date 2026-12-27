@@ -1,9 +1,13 @@
-# Statystyki Handy Apps · 2026-12-20
+# Statystyki Handy Apps · 2026-12-27
 
 | Data | Apka | Styl otwarcia | Temat | Zasięg | Wyśw. | Polub. | Kom. | Zapis. | Udost. |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-20 | BikepackPilot | myth | [Camp spot basics for self-supported bikepacking: 5 calm habits for choosing where to sleep (start looking for a spot while there is still plenty of daylight, check local rules and prefer official campsites or places where camping is clearly allowed, choose flat, well-drained ground away from dry riverbeds and lone trees, keep your camp tidy and leave no trace so it looks untouched in the morning, and keep a backup option like a nearby campsite or lodging in case the plan changes). General, widely agreed guidance only, no medical advice, no fear tone. On-screen text carries the message, faceless. Light product mention only: the app helps you find lodging nearby, and you can plan a self-supported route in minutes. Include the free route plans line and CTA as specified. TikTok caption with a short punchy first line and 3-5 hashtags.](https://www.tiktok.com/@handy_apps82/video/7721262269232893217) | 0 | 129 | 0 | 0 | 0 | 0 |
-| 2026-12-20 | Ready72h | pov | [Flood basics for households: a calm checklist for before, during and after (know your local warnings, move valuables up, keep the go-bag by the door, never walk or drive through floodwater, check official advice before returning home). On-screen text only, general guidance in line with MSB, BBK and RCB, light mention of the free guides.](https://www.instagram.com/reel/DhKNmY9KPxA/) | 1 | 1 | 0 | 0 | 0 | 0 |
+| 2026-12-27 | BikepackPilot | number | [Riding in cold and early-morning conditions on a self-supported trip: 5 calm habits for chilly starts (layer up with thin, easy-to-remove layers instead of one thick one, keep your hands, feet and head warm first since they cool fastest, have a warm drink or snack ready before you roll out, add or shed a layer at the first small climb so you don't sweat and then cool down, and keep a dry spare layer for camp that stays out of your riding kit). General comfort guidance only, no medical advice, no fear tone. On-screen text carries the message, faceless. Light product mention only: you can set surface, heat, wind and rain for each 50 km segment, and gear recommendations adapt to the conditions you enter. Include the free route plans line and CTA as specified. TikTok caption with a short punchy first line and 3-5 hashtags.](https://www.tiktok.com/@handy_apps82/video/7723859949935250721) | 0 | 124 | 0 | 0 | 0 | 0 |
+| 2026-12-27 | Ready72h | pov | [Cooking safely during a power cut: a calm checklist for the right way to heat water and food without a stove. Cover: use only equipment designed for the space you're in, never use a grill, camp stove or gas heater indoors (carbon monoxide risk), ventilate, keep a lid and a fire extinguisher or blanket nearby, don't leave heat sources unattended, and keep a few no-cook options as backup. On-screen text only, general guidance in line with MSB, BBK and RCB, no product pitch beyond a light mention of the free guides at ready72h.com.](https://www.instagram.com/reel/DhcPJa-z7dS/) | 4 | 4 | 0 | 0 | 0 | 0 |
+| 2026-12-23 | BikepackPilot | pov | [Food on the bike: 5 calm snacking habits for long riding days on a self-supported trip (eat small amounts early and often instead of waiting until you're hungry, keep easy-to-reach snacks in a top tube or frame bag so you don't have to stop, mix simple carbs with something salty and something with a bit of fat or protein, keep one emergency snack that you never touch unless plans change, and plan a proper sit-down meal at a town stop when you can). General nutrition and comfort guidance only, no medical advice, no dosing or numbers. On-screen text carries the message, faceless. Light product mention only: the app helps you find food nearby, and you can plan a self-supported route in minutes. Include the free route plans line and CTA as specified. TikTok caption with a short punchy first line and 3-5 hashtags.](https://www.tiktok.com/@handy_apps82/video/7722375507580423457) | 387 | 397 | 0 | 0 | 0 | 0 |
+| 2026-12-23 | Ready72h | question | [Network blackout at home: a calm 5-minute check of what still works (mobile signal, Wi-Fi, landline, card payments, radio) and what to do instead. Simple on-screen text only, general guidance in line with MSB, BBK and RCB: keep a battery radio for official news, agree a meeting point and a paper contact list, keep some cash, save offline maps, and don't flood emergency lines with non-urgent calls. Light mention of the free guides at ready72h.com.](https://www.instagram.com/reel/DhR74FiRprP/) | 1 | 1 | 0 | 0 | 0 | 0 |
+| 2026-12-20 | BikepackPilot | myth | [Camp spot basics for self-supported bikepacking: 5 calm habits for choosing where to sleep (start looking for a spot while there is still plenty of daylight, check local rules and prefer official campsites or places where camping is clearly allowed, choose flat, well-drained ground away from dry riverbeds and lone trees, keep your camp tidy and leave no trace so it looks untouched in the morning, and keep a backup option like a nearby campsite or lodging in case the plan changes). General, widely agreed guidance only, no medical advice, no fear tone. On-screen text carries the message, faceless. Light product mention only: the app helps you find lodging nearby, and you can plan a self-supported route in minutes. Include the free route plans line and CTA as specified. TikTok caption with a short punchy first line and 3-5 hashtags.](https://www.tiktok.com/@handy_apps82/video/7721262269232893217) | 394 | 430 | 0 | 0 | 0 | 0 |
+| 2026-12-20 | Ready72h | pov | [Flood basics for households: a calm checklist for before, during and after (know your local warnings, move valuables up, keep the go-bag by the door, never walk or drive through floodwater, check official advice before returning home). On-screen text only, general guidance in line with MSB, BBK and RCB, light mention of the free guides.](https://www.instagram.com/reel/DhKNmY9KPxA/) | 2 | 2 | 0 | 0 | 0 | 0 |
 | 2026-12-16 | BikepackPilot | pov | [Solo bikepacking safety habits: 5 calm routines for riding self-supported alone (share your rough route and daily end point with someone you trust, set a simple daily check-in time, keep phone charged and a paper or offline backup of key info, aim to arrive at your stop with daylight to spare, and trust your gut: change plans if a spot or situation feels off). General, widely agreed guidance only, no medical advice, no fear tone. On-screen text carries the message. Light product mention only: one-tap location check-in for peace of mind, and your data stays on your device.](https://www.tiktok.com/@handy_apps82/video/7719778330165202215) | 237 | 239 | 0 | 0 | 0 | 0 |
 | 2026-12-16 | Ready72h | number | [Keeping warm overnight without power: layers, one room, safe habits](https://www.instagram.com/reel/Dg_6leXMy1v/) | 17 | 17 | 0 | 0 | 0 | 0 |
 | 2026-12-13 | BikepackPilot | question | [Riding on rough gravel and unpaved surfaces on a self-supported trip: 5 calm habits for rough ground (choose a line early and look ahead rather than at your front wheel, keep a relaxed grip and loose elbows to absorb bumps, shift to an easier gear before climbs and loose sections, check tyre pressure suits your load and surface, and expect a slower pace and fewer kilometres per day). General comfort and technique guidance only, no medical advice. On-screen text carries the message. Light product mention only: you can set surface for each 50 km segment, the app calculates realistic riding days, not just kilometres, and gear recommendations adapt to the conditions you enter (e.g. rough surface).](https://www.tiktok.com/@handy_apps82/video/7718664439997680929) | 215 | 228 | 0 | 0 | 0 | 0 |
@@ -68,22 +72,22 @@
 
 | apka | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
-| BikepackPilot | 30 | 130 | 0.2 |
-| Ready72h | 31 | 14 | 0.1 |
+| BikepackPilot | 32 | 146 | 0.2 |
+| Ready72h | 33 | 13 | 0.1 |
 
 ## Średni zasięg wg: styl otwarcia
 
 | styl otwarcia | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
 | (przed testem) | 14 | 6 | 0.3 |
-| myth | 9 | 82 | 0.3 |
-| number | 9 | 107 | 0.1 |
-| pov | 20 | 97 | 0.0 |
-| question | 9 | 66 | 0.0 |
+| myth | 9 | 126 | 0.3 |
+| number | 10 | 96 | 0.1 |
+| pov | 22 | 106 | 0.0 |
+| question | 10 | 60 | 0.0 |
 
 ## Średni zasięg wg: forma
 
 | forma | Postów | Śr. zasięg | Śr. reakcje |
 |---|---|---|---|
-| pokaz slajdów | 36 | 65 | 0.1 |
-| rolka | 25 | 80 | 0.1 |
+| pokaz slajdów | 38 | 72 | 0.1 |
+| rolka | 27 | 88 | 0.1 |
