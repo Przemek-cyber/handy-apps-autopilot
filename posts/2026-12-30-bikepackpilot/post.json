@@ -1,0 +1,69 @@
+{
+  "app": "bikepackpilot",
+  "platform": "tiktok",
+  "format": "reel",
+  "style": "reel",
+  "hook_style": "pov",
+  "topic": "Arriving in a new town on a self-supported trip: a calm 5-step stop routine for a quick, useful resupply (scan the town for what you need before you stop: water, food, repair, lodging; do the essentials first, like refilling bottles and buying food, before you relax; keep a short list on your phone or in your head so you don't wander; check opening hours, since small shops often close midday or on Sundays; and eat a proper meal and charge devices while you're there). General practical guidance only, no medical advice, no fear tone. On-screen text carries the message, faceless. Light product mention only: the app helps you find water, food, bike repair and lodging nearby, and you can plan a self-supported route in minutes. Include the free route plans line and CTA as specified. TikTok caption with a short punchy first line and 3-5 hashtags.",
+  "pillar": "value",
+  "publish_on": "2026-12-30",
+  "created_at": "2026-12-28T17:56:05+00:00",
+  "content": {
+    "format": "reel",
+    "hook": "POV: you roll into a new town",
+    "scenes": [
+      {
+        "text": "POV: you roll into a *new town*",
+        "seconds": 2,
+        "visual": "card"
+      },
+      {
+        "text": "Scan for water, food, repair, lodging. *Essentials first*.",
+        "seconds": 3,
+        "visual": "clip",
+        "clip": "find-water-food-repair-nearby.mp4"
+      },
+      {
+        "text": "Keep a short list. Check *opening hours*. Then eat and charge up.",
+        "seconds": 3,
+        "visual": "card"
+      },
+      {
+        "text": "Plan your self-supported *route* in minutes",
+        "seconds": 2.6,
+        "visual": "card"
+      }
+    ],
+    "caption": "Bikepacking resupply tips: a calm 5-step routine for when you roll into a new town on a self-supported trip.\n\n1. Scan the town before you stop: water, food, repair, lodging.\n2. Essentials first: refill bottles, buy food. Relax after.\n3. Keep a short list on your phone or in your head so you don't wander.\n4. Check opening hours. Small shops often close midday or on Sundays.\n5. Eat a proper meal and charge your devices while you're there.\n\nBikepackPilot helps you find water, food, bike repair and lodging nearby, and you can plan a self-supported route in minutes.\n\nWhat's the first thing you do in a new town?\n\nFree route plans with maps (Tour Divide, EuroVelo, Green Velo…): bikepackpilot.com/routes\nPlan your next trip at bikepackpilot.com (link in bio).",
+    "question": "What's the first thing you do in a new town?",
+    "hashtags": [
+      "#bikepacking",
+      "#bikepackingtips",
+      "#bicycletouring",
+      "#gravelbike"
+    ],
+    "alt_text": "Text-only video: a calm 5-step town stop routine for bikepackers, plus an app screen showing nearby water, food, bike repair and lodging.",
+    "sources_used": []
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.6,
+    "music": "06-mfcc-261601.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Caption first line is not keyword-rich; it should lead with searchable words such as 'bikepacking resupply tips'.",
+        "Scene 3 text is 13 words, over the 12-word limit.",
+        "Final scene says 'Plan your resupply stops in minutes'. The approved facts only say you can plan a self-supported route in minutes, so this stretches the claim.",
+        "#bikepackingroute is weak and niche on TikTok. I swapped it for more commonly used tags."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}

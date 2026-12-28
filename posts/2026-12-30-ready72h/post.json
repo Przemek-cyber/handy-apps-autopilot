@@ -1,0 +1,72 @@
+{
+  "app": "ready72h",
+  "platform": "instagram",
+  "format": "reel",
+  "style": "slideshow",
+  "hook_style": "myth",
+  "topic": "Hygiene and toilet when the water is off: a calm 72-hour checklist. Cover the basics in line with MSB, BBK and RCB: keep a small stock of water set aside for hygiene (separate from drinking water), wet wipes and hand sanitiser, soap, bin bags, toilet paper, and a simple backup toilet plan (a sturdy bucket with a bag, kept lidded). Wash hands after the toilet and before eating or preparing food. Follow local authority advice on sewage and tap water. Keep rubbish bagged and sealed. On-screen text only, no medical detail, light mention of the free calculators and guides at ready72h.com.",
+  "pillar": "value",
+  "publish_on": "2026-12-30",
+  "created_at": "2026-12-28T17:55:19+00:00",
+  "content": {
+    "format": "carousel",
+    "hook": "You stock drinking water. Stock hygiene water too.",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "You stock drinking water. Stock *hygiene* water too.",
+        "body": "A calm 72-hour checklist for when the taps stop."
+      },
+      {
+        "kind": "point",
+        "title": "Stock the *basics*",
+        "body": "Separate hygiene water, soap, wet wipes, sanitiser, toilet paper, bin bags."
+      },
+      {
+        "kind": "point",
+        "title": "Backup *toilet*, clean hands",
+        "body": "Bucket, bag, lid. Wash hands after the toilet and before food. Seal rubbish."
+      },
+      {
+        "kind": "cta",
+        "title": "A calm plan for the first *72 hours*",
+        "body": ""
+      }
+    ],
+    "caption": "Hygiene and toilet plan when the water is off: you stock drinking water, but hygiene water matters too.\n\nA calm checklist, in line with MSB, BBK and RCB guidance:\n• Set aside water just for hygiene, separate from drinking water\n• Soap, wet wipes, hand sanitiser, toilet paper, bin bags\n• Backup toilet: a sturdy bucket with a bag, kept lidded\n• Wash hands after the toilet and before eating or preparing food\n• Keep rubbish bagged and sealed\n• Follow local authority advice on sewage and tap water\n\nNothing fancy. Just a few things in a cupboard.\n\nDo you have a sturdy bucket with a lid at home?\n\nFree calculators and guides: ready72h.com\nComment \"PLAN\" and I'll send you the link in DM — or tap the link in bio.",
+    "question": "Do you have a sturdy bucket with a lid at home?",
+    "hashtags": [
+      "#72hourkit",
+      "#emergencypreparedness",
+      "#emergencywater",
+      "#householdpreparedness",
+      "#preparednesschecklist"
+    ],
+    "alt_text": "Carousel: hygiene water, soap, wipes and bin bags, a backup bucket toilet with a lid, and hand washing for a 72-hour water outage.",
+    "sources_used": [
+      "MSB (Sweden) — 'In case of crisis or war' guidance",
+      "BBK (Germany) — emergency preparedness guide",
+      "RCB (Poland) — Rządowe Centrum Bezpieczeństwa guidance"
+    ]
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 9.5,
+    "music": "07-nastelbom-463071.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Slide 2 clip (checklist-water-supplies.mp4) shows the drinking-water list (9 L per person, purification tablets), not hygiene water, soap or wipes. The clip doesn't match the slide text, so I removed it.",
+        "#powerOutageTips is about power cuts, but the post is about a water outage. I replaced it with #emergencywater, which fits the topic.",
+        "Everything else passes. The structure, word limits and caption format are correct. The CTA and the ready72h.com line are in the right order. The advice is general, safe and calm. There are no unapproved product claims."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}
