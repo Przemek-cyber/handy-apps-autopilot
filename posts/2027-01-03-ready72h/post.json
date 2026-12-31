@@ -1,0 +1,75 @@
+{
+  "app": "ready72h",
+  "platform": "instagram",
+  "format": "reel",
+  "style": "reel",
+  "hook_style": "pov",
+  "topic": "Rotating your 72-hour supplies: a calm 10-minute check twice a year. Cover: pick two easy dates (for example when the clocks change), check expiry dates on food, water and batteries, move items that expire soon to your everyday cupboard and replace them, test torches and the radio, refresh cash and copies of documents, and update clothes and sizes for kids. Keep it simple: one box or shelf, one list, one reminder in your calendar. On-screen text only, general guidance in line with MSB, BBK and RCB, light mention of the free calculators and guides at ready72h.com.",
+  "pillar": "value",
+  "publish_on": "2027-01-03",
+  "created_at": "2026-12-31T15:22:28+00:00",
+  "content": {
+    "format": "reel",
+    "hook": "POV: your 72-hour box expired last year",
+    "caption": "72-hour emergency kit check: rotating your supplies takes 10 minutes, twice a year.\n\nHere is the calm version:\n• Pick two dates. Clock change days work well.\n• Check expiry dates on food, water and batteries.\n• Move items that expire soon to your everyday cupboard. Replace them.\n• Test the torch and the radio.\n• Refresh cash and copies of documents.\n• Update clothes and sizes for kids.\n\nOne box or shelf. One list. One calendar reminder. Done.\n\nThis follows general guidance from MSB, BBK and RCB.\n\nWhich two dates would you pick?\n\nFree calculators and guides: ready72h.com\nComment \"PLAN\" and I'll send you the link in DM — or tap the link in bio.",
+    "question": "Which two dates would you pick?",
+    "hashtags": [
+      "#72hourkit",
+      "#emergencypreparedness",
+      "#householdpreparedness",
+      "#emergencysupplies",
+      "#preparednesschecklist"
+    ],
+    "alt_text": "Reel with text and app screens: a calm 10-minute, twice-a-year check of 72-hour supplies covering expiry dates, torch and radio, cash, documents and kids' sizes.",
+    "sources_used": [
+      "MSB",
+      "BBK",
+      "RCB"
+    ],
+    "scenes": [
+      {
+        "text": "POV: your 72-hour box *expired* last year",
+        "seconds": 2,
+        "visual": "card"
+      },
+      {
+        "text": "Twice a year, 10 minutes: check *expiry dates* on food, water, batteries",
+        "seconds": 3,
+        "visual": "clip",
+        "clip": "checklist-water-supplies.mp4"
+      },
+      {
+        "text": "Test torch and radio. Refresh *cash*, documents and kids' sizes",
+        "seconds": 3,
+        "visual": "clip",
+        "clip": "go-bag-15-minutes.mp4"
+      },
+      {
+        "text": "One box. One list. One *calendar reminder*.",
+        "seconds": 2.5,
+        "visual": "card"
+      }
+    ]
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.5,
+    "music": "19-tatamusic-595121.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Alt text says 'Text-only reel' but two scenes use app-screen clips; corrected.",
+        "#powercutprep is a rarely used, invented-style compound; replaced with #emergencysupplies.",
+        "Caption first line was a hook rather than keyword-rich; changed to lead with '72-hour emergency kit check'.",
+        "Structure, timing (10.5 s), clips, product claims, CTA and safety of advice are fine."
+      ]
+    },
+    {
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}

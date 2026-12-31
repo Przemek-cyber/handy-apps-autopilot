@@ -1,0 +1,80 @@
+{
+  "app": "bikepackpilot",
+  "platform": "tiktok",
+  "format": "reel",
+  "style": "slideshow",
+  "hook_style": "question",
+  "topic": "Riding in the dark on a self-supported trip: 5 calm habits for early starts, late finishes and unplanned night riding (use a front light bright enough for your speed and a rear light on flashing or steady mode, add reflective bits on your clothing, bags and ankles, slow down a little since you see less and judge distance worse, carry spare batteries or a power bank and check your lights before you roll out, and aim to finish with daylight to spare but keep a simple plan B like a nearby lodging or campsite if the day runs long). General visibility and comfort guidance only, no medical advice, no fear tone. On-screen text carries the message, faceless. Light product mention only: the app calculates realistic riding days, not just kilometres, so you can plan to arrive in daylight, and it helps you find lodging nearby. Include the free route plans line and CTA as specified. TikTok caption with a short punchy first line and 3-5 hashtags.",
+  "pillar": "value",
+  "publish_on": "2027-01-03",
+  "created_at": "2026-12-31T15:23:37+00:00",
+  "content": {
+    "format": "carousel",
+    "hook": "How ready are you for riding in the dark?",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Ready for *riding in the dark*?",
+        "body": "5 calm habits for early starts and late finishes"
+      },
+      {
+        "kind": "point",
+        "title": "Light up, *be seen*",
+        "body": "Front light bright for your speed. Rear light on. Reflective bits on clothes, bags, ankles."
+      },
+      {
+        "kind": "point",
+        "title": "Slow down, *plan B*",
+        "body": "Ease off a little. Check lights, carry a power bank. Finish in daylight, know a nearby bed.",
+        "clip": "realistic-riding-days.mp4"
+      },
+      {
+        "kind": "cta",
+        "title": "Plan *realistic days*",
+        "body": ""
+      }
+    ],
+    "caption": "Night riding tips for bikepacking: 5 calm habits.\n\n1. Front light bright enough for your speed, rear light on.\n2. Reflective bits on clothing, bags and ankles.\n3. Slow down a little. You see less and judge distance worse.\n4. Carry spare batteries or a power bank. Check your lights before you roll out.\n5. Aim to finish with daylight to spare, with a simple plan B like a nearby lodging or campsite.\n\nBikepackPilot calculates realistic riding days, not just kilometres, which helps when you plan each day. It also helps you find lodging nearby.\n\nDo you carry a power bank on rides?\n\nFree route plans with maps (Tour Divide, EuroVelo, Green Velo…): bikepackpilot.com/routes\nPlan your next trip at bikepackpilot.com (link in bio).",
+    "question": "Do you carry a power bank on rides?",
+    "hashtags": [
+      "#bikepacking",
+      "#bikepackingtips",
+      "#cyclingtips",
+      "#cycling",
+      "#nightriding"
+    ],
+    "alt_text": "Carousel on 5 calm habits for night riding while bikepacking: lights, reflective gear, slower pace, spare power, finish in daylight with a plan B.",
+    "sources_used": []
+  },
+  "media": {
+    "video": "reel.mp4",
+    "cover": "cover.jpg",
+    "duration": 10.5,
+    "music": "02-alex-morgan-nostalgia-591320.mp3"
+  },
+  "qa": [
+    {
+      "verdict": "fix",
+      "issues": [
+        "Caption claims the app lets you 'plan to arrive in daylight'. Approved facts only say it calculates realistic riding days from the conditions you enter. It says nothing about daylight, so I reworded the claim.",
+        "The first caption line is a long question. TikTok needs a short, punchy, keyword-rich opener, so I rewrote it around 'night riding' and 'bikepacking'.",
+        "#touringbike is weak on TikTok. I replaced it with #cycling.",
+        "Slide 3 pairs a realistic-riding-days clip with 'Finish in daylight'. That's acceptable, but the CTA title should not imply the app plans for daylight, so I softened it."
+      ]
+    },
+    {
+      "verdict": "fix",
+      "issues": [
+        "Caption says rear light 'flashing or steady'. Some countries (e.g. Germany) restrict flashing bike lights, and the audience includes German speakers. Removed the detail to keep the advice general and safe.",
+        "Everything else checks out: product claims are all in the approved facts, structure and word counts are valid, the clip matches, the caption length is fine, and the question and hashtags are fine."
+      ]
+    },
+    {
+      "verdict": "fix",
+      "issues": [
+        "Cover title is 9 words (max 8). Shortened it.",
+        "Everything else checks out: product claims are all in the approved facts, the advice is general and safe, the tone is calm, the caption length and structure are right, and the CTA and routes line are exact."
+      ]
+    }
+  ]
+}
